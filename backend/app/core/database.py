@@ -152,7 +152,7 @@ def init_admin_emails_table() -> None:
             VALUES (?, ?, ?)
             ON CONFLICT(email) DO UPDATE SET password = excluded.password
             """,
-            ("karcode95@gmail.com", "testin@test", utc_now()),
+            ("XXX", "XXX", utc_now()),
         )
         connection.commit()
 
