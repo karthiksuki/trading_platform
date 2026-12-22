@@ -5,7 +5,9 @@ services:
     environment:
       TRADING_DB_PATH: /data/trading.db
       MARKET_DATA_SOURCE: polymarket
-      TRADING_ENCRYPTION_KEY: ${TRADING_ENCRYPTION_KEY:-change-this-before-production}
+      TRADING_ENCRYPTION_KEY: ${TRADING_ENCRYPTION_KEY:-<KEY_CHANGE>}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-<KEY_CHANGE>}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-<KEY_CHANGE>}
     volumes:
       - trading_data:/data
     ports:
